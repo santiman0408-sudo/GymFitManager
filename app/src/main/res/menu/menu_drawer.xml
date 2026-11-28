@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group
+        android:id="@+id/grupo_principal"
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_inicio"
+            android:title="Inicio" />
+
+        <item
+            android:id="@+id/nav_sedes"
+            android:title="Sedes" />
+
+    </group>
+
+    <item
+        android:id="@+id/grupo_gestion"
+        android:title="GESTIÓN DEL GIMNASIO">
+
+        <menu>
+            <group android:checkableBehavior="single">
+
+                <item
+                    android:id="@+id/nav_socios"
+                    android:title="Socios" />
+
+                <item
+                    android:id="@+id/nav_entrenadores"
+                    android:title="Entrenadores" />
+
+                <item
+                    android:id="@+id/nav_membresias"
+                    android:title="Membresías" />
+
+                <item
+                    android:id="@+id/nav_pagos"
+                    android:title="Pagos" />
+
+                <item
+                    android:id="@+id/nav_asistencias"
+                    android:title="Asistencias" />
+
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/grupo_entrenamiento"
+        android:title="ENTRENAMIENTO">
+
+        <menu>
+            <group android:checkableBehavior="single">
+
+                <item
+                    android:id="@+id/nav_rutinas"
+                    android:title="Rutinas de entrenamiento" />
+
+                <item
+                    android:id="@+id/nav_progreso"
+                    android:title="Progreso físico" />
+
+                <item
+                    android:id="@+id/nav_historial"
+                    android:title="Historial de entrenamiento" />
+
+                <item
+                    android:id="@+id/nav_observaciones"
+                    android:title="Observaciones del entrenador" />
+
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/grupo_administracion"
+        android:title="ADMINISTRACIÓN">
+
+        <menu>
+            <group android:checkableBehavior="single">
+
+                <item
+                    android:id="@+id/nav_salarios"
+                    android:title="Consulta de salarios" />
+
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/grupo_informacion"
+        android:title="INFORMACIÓN">
+
+        <menu>
+            <group android:checkableBehavior="single">
+
+                <item
+                    android:id="@+id/nav_nosotros"
+                    android:title="Nosotros" />
+
+                <item
+                    android:id="@+id/nav_contactos"
+                    android:title="Contactos" />
+
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/nav_cerrar_sesion"
+        android:title="Cerrar sesión" />
+
+</menu>

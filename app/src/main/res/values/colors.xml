@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores básicos -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Identidad visual GymFitManager -->
+    <color name="gym_navy">#101820</color>
+    <color name="gym_green">#35C46A</color>
+    <color name="gym_green_dark">#249B50</color>
+
+    <!-- Fondos -->
+    <color name="gym_background">#F4F6F9</color>
+    <color name="gym_card">#FFFFFFFF</color>
+
+    <!-- Textos -->
+    <color name="gym_text_primary">#17212B</color>
+    <color name="gym_text_secondary">#64748B</color>
+
+    <!-- Estados -->
+    <color name="gym_error">#DC2626</color>
+    <color name="gym_success">#16A34A</color>
+    <color name="gym_border">#DCE2E9</color>
+</resources>

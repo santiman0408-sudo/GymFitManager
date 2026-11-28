@@ -1,0 +1,24 @@
+# Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+**/build/
+local.properties
+
+# Archivos generados
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Configuración local
+secrets.properties
+
+# Firebase
+google-services.json
+
+# Logs
+*.log

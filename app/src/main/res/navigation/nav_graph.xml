@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_inicio">
+
+    <!-- Pantalla principal -->
+    <fragment
+        android:id="@+id/nav_inicio"
+        android:name="com.gymfitmanager.app.ui.home.HomeFragment"
+        android:label="Inicio" />
+
+    <!-- Administración de sedes -->
+    <fragment
+        android:id="@+id/nav_sedes"
+        android:name="com.gymfitmanager.app.ui.sedes.SedesFragment"
+        android:label="Sedes" />
+
+    <!-- Gestión de socios -->
+    <fragment
+        android:id="@+id/nav_socios"
+        android:name="com.gymfitmanager.app.ui.socios.SociosFragment"
+        android:label="Socios" />
+
+</navigation>
